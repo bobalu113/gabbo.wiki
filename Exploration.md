@@ -1,0 +1,1 @@
+The gabbo universe is composed of three basic building blocks: rooms, organisms, and inanimate objects.
