@@ -4,6 +4,7 @@
 * [[Feelings]]
 * [[Interface]]
 * [[Settings]]
+
 [[Commands]]
 * [[Communication]]
   * [[chat]]
