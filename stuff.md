@@ -1,1 +1,1 @@
-Besides [[rooms]], the universe is made of [[stuff]]. Stuff is classified into two main types, [[things]] and [[organisms]]. 
+Besides [[rooms]], the universe is made of stuff. Stuff is classified into two main types, [[things]] and [[organisms]]. 
