@@ -1,4 +1,4 @@
-The game universe is composed of three different types of [[objects]], or building blocks: [[rooms]], [[organisms]], and [[things]]. Everything you encounter while exploring the game will fall into one of these three categories. Rooms represent space in the game, while organisms represent objects made of living (or undead) organic matter and things represent objects made of dead or inorganic matter.
+As you explore the game, you will encounter a taxonomy of different objects which make up the universe around you. At the top, objects are classified as either [[rooms]] or [[stuff]]. Of the stuff, objects may either be [[things]] or [[organisms]], and of the [[organisms]], objects my be either [[creatures]] or [[avatars]]. Everything you interact with in the game is made up of these basic building blocks.
 
 See also:
-  [[objects]], [[organisms]], [[rooms]], [[things]]
+  [[avatars]], [[creatures]], [[organisms]], [[rooms]], [[stuff]], [[things]]
