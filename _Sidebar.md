@@ -6,6 +6,7 @@
   * [[creatures]]
   * [[environment]]
   * [[exits]]
+  * [[id]]
   * [[inventory]]
   * [[movement]]
   * [[organisms]]
