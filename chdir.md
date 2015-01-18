@@ -1,5 +1,3 @@
-### chdir
-
 #### Usage
     chdir [dir]
 
