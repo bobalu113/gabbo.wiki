@@ -1,0 +1,1 @@
+Things represent [[stuff]] in the game made from dead or inorganic matter, as compared to [[organisms]], which represent living objects. Some things are [[containers]], which can hold other things inside of them. Besides containers, things do not have [[inventories]]. All things have one at least one [[id]], "thing", which may be used to interact with them on the command line. 
