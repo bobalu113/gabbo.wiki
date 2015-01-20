@@ -6,6 +6,7 @@
   * [[creatures]]
   * [[environment]]
   * [[exits]]
+  * [[flavor]]
   * [[id]]
   * [[inventory]]
   * [[movement]]
